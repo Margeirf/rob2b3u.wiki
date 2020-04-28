@@ -1,7 +1,10 @@
 ## Smíðin á vélmenninu
 Ég byrjaði á að setja saman grindina sem mun halda vélmenninu saman og setti mótorana fyrir dekkin.
+
 ![Grind](https://raw.githubusercontent.com/Margeirf/rob2b3u/master/Myndir/frame.PNG)
+
 Næst voru dekkin sett undir, komið fyrir skjáinum, loftnetinu fyrir fjarstýringuna, batteríið sett í og allt tengt saman.
+
 ![Dekk og stuff](https://raw.githubusercontent.com/Margeirf/rob2b3u/master/Myndir/dekkogshit.PNG)
 
 Svo var byrjað að setja saman arminn með klóinni og tengdir voru mótorarnir sem stjórna honum.
