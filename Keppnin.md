@@ -4,4 +4,8 @@ Keppendur reyna svo að safna eins mörgum kubbum í svæðin sín og þeir geta
 
 ![Völlurinn](https://pbs.twimg.com/media/D5PXi2iXkAASl3u?format=jpg&name=large)
 
-![Lika braut](https://raw.githubusercontent.com/Margeirf/rob2b3u/master/Myndir/btaut.PNG)
+Hérna sést völlurinn að ofan frá
+
+![braut](https://raw.githubusercontent.com/Margeirf/rob2b3u/master/Myndir/Capture.PNG)
+
+![lika braut](https://raw.githubusercontent.com/Margeirf/rob2b3u/master/Myndir/Captdgdure.PNG)
