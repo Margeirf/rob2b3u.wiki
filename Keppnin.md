@@ -3,3 +3,5 @@ Keppt er á 12ft x 12ft velli sem umkringdur er af málmplötum, svo að vélmen
 Keppendur reyna svo að safna eins mörgum kubbum í svæðin sín og þeir geta áður en ákveðinn tími rennur út.
 
 ![Völlurinn](https://pbs.twimg.com/media/D5PXi2iXkAASl3u?format=jpg&name=large)
+
+![Lika braut](https://raw.githubusercontent.com/Margeirf/rob2b3u/master/Myndir/btaut.PNG)
